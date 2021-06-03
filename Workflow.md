@@ -1,0 +1,1 @@
+![](https://github.com/DUNE/garana/blob/develop/doc/garana_workflow.png)

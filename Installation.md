@@ -64,7 +64,7 @@ git clone https://github.com/chilge/garana
 3. cd into the build directory
 4. Generate the CMake files
 ``` cmake
-cmake /path/to/garana
+cmake -DBUILD_W_CET=OFF /path/to/garana
 ```
 5. Build
 ``` cmake

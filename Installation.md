@@ -1,7 +1,7 @@
 DISCLAIMER: the installation procedure has only been tested with Ubuntu 20.04 and on the DUNE nodes (SLF 7.9 (Nitrogen))
 
 # Dependencies
-* [ROOT](https://root.cern/install/) v6_22_00 through v6_22_06
+* [ROOT](https://root.cern/install/) v6.22/00 and higher with pyROOT enabled (see local build install)
 * [Python 3](https://www.python.org/download/releases/3.0/) (also a dependency of ROOT)
 * [CMake](https://cmake.org/) v3.8 through v3.19
 
@@ -54,6 +54,8 @@ mrb i -j4 #(-j<number of cores>)
 
 # Locally (e.g. on your laptop)
 This option is probably preferred for speed, especially with graphics.
+
+Note, to my knowledge, there are not any pre-compiled ROOT binaries with pyROOT support. If this was how you installed ROOT locally or otherwise do not currently have pyROOT support or are installing ROOT from scratch, you will need to (re)build ROOT with two build options specified at generation time: `-Dpython=ON -Dpython3=ON`. 
 
 1. Make a work area and clone the garana git repository  
 ```shell

@@ -19,7 +19,7 @@ branch name   | data type                                        | description
  Event        | Int_t                                            | event number
  GIndex       | std::vector\<Int_t\>                             | index of GENIE interaction in this event; = -1 if it's not a GENIE interaction
  GTruth       | std::vector\<garana::GTruth\>                    | GENIE ghep record for each GENIE interaction
- FSParticles  | std::vector\<std::vector\<garana\<FSParticle\>\> | final state particle kinematics (applies to GENIE or cosmics)
+ FSParticles  | std::vector\<std::vector\<garana::FSParticle\>\> | final state particle kinematics (applies to GENIE or cosmics)
 
 ### g4Tree
 
